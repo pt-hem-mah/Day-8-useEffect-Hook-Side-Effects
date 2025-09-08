@@ -1,0 +1,39 @@
+ .card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  width: 250px;
+  height: 550px;
+  margin: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;            /* fixed height for all images */
+  object-fit: contain;      /* keeps image aspect ratio */
+  background: #f9f9f9;      /* in case image doesn’t fill */
+}
+
+ .card h3 {
+  font-size: 18px;         
+  font-weight: 600;
+  margin-bottom: 8px;
+
+  display: -webkit-box;        /* required */
+  -webkit-line-clamp: 2;       /* max 2 lines */
+  -webkit-box-orient: vertical;
+  overflow: hidden;            /* hide extra text */
+  text-overflow: ellipsis;     /* add "..." */
+}
+  
+.card-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;    /* max 4 lines */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 14px;
+  color: #555;
+}
